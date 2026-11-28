@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- **CI job names no longer carry the Bun version.** The `test` job in `.github/workflows/ci.yml` now has the explicit name `test (${{ matrix.os }})`, so a Bun bump no longer renames the required checks. The required names are `test (ubuntu-latest)` and `test (windows-latest)`.
 - **Migrate to TypeScript on Bun + MCP 2.0.** Replace the Python FastMCP stack
   (`server.py`, `fmcp/`, `pyproject.toml`, `uv.lock`) with a Bun TypeScript
   server using `@modelcontextprotocol/server` 2.0 (`serveStdio` /
